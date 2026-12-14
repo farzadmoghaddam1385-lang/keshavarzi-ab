@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مقالات و آموزش مهندسی آب و خاک | اب</title>
+  <meta name="description" content="مقالات تخصصی مهندسی آب، راهنمای انتخاب قطره‌چکان‌های PC، مقایسه لوله‌های PE80 و PE100 و اصول محاسبه توان الکتروپمپ شناور چاه عمیق با تاریخ ۱۴۰۵/۰۹/۲۲.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+   <header class="header">
+    <div class="container flex-between">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-seedling"></i>
+        <span> تسیسات و کشاورزی <span>اب</span></span>
+      </a>
+
+      <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+        <input type="text" id="searchInput" placeholder="جستجوی نام قطعه، لوله، پمپ، اتصالات...">
+      </div>
+
+      <div class="header-actions">
+        <button id="cartBtn" class="action-btn" aria-label="سبد خرید">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="badge" id="cartCount">۰</span>
+        </button>
+        <button class="action-btn mobile-menu-toggle" id="mobileMenuToggle" type="button" aria-label="باز کردن منو" aria-controls="navMenuWrapper">
+          <span class="hamburger-icon" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+          <span hidden>منوی دسترسی</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- نوبار ناوبری بین صفحات -->
+  <nav class="top-nav-bar">
+    <div class="container nav-bar-inner">
+      <div class="nav-menu-wrapper" id="navMenuWrapper">
+        <div class="mobile-menu-header">
+          <span class="mobile-menu-title">منوی اصلی</span>
+          <button class="mobile-menu-close" id="mobileMenuClose" type="button" aria-label="بستن منو">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <div class="nav-links-list">
+          <a href="index.html" class="nav-link">صفحه اصلی</a>
+          <a href="shop.html" class="nav-link">فروشگاه تجهیزات</a>
+          <a href="blog.html" class="nav-link active">مقالات تخصصی</a>
+          <a href="about.html" class="nav-link">درباره ما</a>
+          <a href="contact.html" class="nav-link">تماس با ما</a>
+        </div>
+      </div>
+      <div class="nav-backdrop" id="navBackdrop"></div>
+    </div>
+  </nav>
+
+  <main class="blog-main">
+    <div class="blog-hero">
+      <h1><i class="fa-solid fa-book-open-reader"></i> پایگاه دانش و مقالات تخصصی مهندسی آب</h1>
+      <p>مرجع جامع مقالات مهندسی آب، طراحی سیستم‌های آبیاری تحت‌فشار، محاسبات هیدرولیکی خطوط انتقال و تجهیزات پمپاژ کشاورزی.</p>
+    </div>
+
+    <!-- مقاله اول -->
+    <article class="article-card">
+      <div class="article-meta">
+        <span><i class="fa-regular fa-calendar"></i> ۱۴۰۵/۰۹/۲۲</span>
+        <span><i class="fa-regular fa-clock"></i> زمان مطالعه: ۶ دقیقه</span>
+        <span><i class="fa-solid fa-tag"></i> آبیاری قطره‌ای</span>
+      </div>
+      <h2 class="article-title">راهنمای جامع انتخاب قطره‌چکان بر اساس شیب زمین و سختی آب</h2>
+      <div class="article-content">
+        <p>در طراحی شبکه‌های آبیاری تحت‌فشار (قطره‌ای)، انتخاب نوع قطره‌چکان (Dripper) نقش حیاتی در یکنواختی پخش آب و جلوگیری از افت راندمان سیستم دارد. شناخت دقیق رفتار هیدرولیکی قطره‌چکان‌های جبران‌کننده فشار (PC) و مدل‌های دبی ثابت در اراضي شیب‌دار از الزامات مهندسی است.</p>
+        
+        <h3>۱. تفاوت قطره‌چکان‌های معمولی و جبران‌کننده فشار (PC)</h3>
+        <p>در قطره‌چکان‌های عادی، میزان آبدهی مستقیماً تابع فشار ورودی است؛ بنابراین در اراضی دارای شیب طولی، افت یا افزایش فشار در طول لوله فرعی باعث تغییر شدید دبی خروجی در ابتدای و انتهای خط می‌شود. در مقابل، قطره‌چکان‌های PC (Pressure Compensating) مجهز به دیافراگم سیلیکونی متحرک هستند که در بازه وسیعی از فشار (معمولاً ۱ تا ۴ بار)، دبی ثابت و مشخصی را تخلیه می‌کنند.</p>
+
+        <div class="tech-box">
+          <i class="fa-solid fa-circle-info"></i> <strong>نکته اجرایی:</strong> در باغات واقع در دامنه‌ها و زمین‌های با شیب بیش از ۳ درصد، استفاده از قطره‌چکان‌های PC نتافیم یا مشابه استاندارد الزامی است تا یکنواختی انتشار (EU) بالای ۹۰٪ حفظ شود.
+        </div>
+
+        <h3>۲. چالش سختی آب و گرفتگی رسوبی (کلسیمی و بیولوژیک)</h3>
+        <p>آب‌های کشاورزی دارای املاح کلسیم، منیزیم و بی‌کربنات بالا مستعد رسوب‌گذاری در لابیرنت (مسیریابی داخلی) قطره‌چکان‌ها هستند. برای پیشگیری از گرفتگی:</p>
+        <ul>
+          <li><strong>سیستم فیلتراسیون مناسب:</strong> استفاده ترکیبی از هیدروسیکلون، فیلتر شنی و فیلتر توری/دیسکی اتوماتیک متناسب با دبی چاه.</li>
+          <li><strong>اسیدشویی دوره‌ای:</strong> تزریق اسید نیتریک یا فسفریک با پمپ تزریق به منظور تنظیم pH آب آبیاری و حل کردن رسوبات کلسیمی انباشته شده.</li>
+          <li><strong>انتخاب قطره‌چکان‌های توربولنت ضد گرفتگی:</strong> مدل‌هایی با مسیر جریان آشوبگر بزرگ و مکانیسم خودشویش (Self-Flushing).</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- مقاله دوم -->
+    <article class="article-card">
+      <div class="article-meta">
+        <span><i class="fa-regular fa-calendar"></i> ۱۴۰۵/۰۹/۲۲</span>
+        <span><i class="fa-regular fa-clock"></i> زمان مطالعه: ۵ دقیقه</span>
+        <span><i class="fa-solid fa-tag"></i> لوله‌های پلی‌اتیلن</span>
+      </div>
+      <h2 class="article-title">تفاوت لوله‌های PE80 با PE100 در تحمل بار و عمر کاری</h2>
+      <div class="article-content">
+        <p>پلی‌اتیلن‌های سنگین (HDPE) مواد اولیه ساخت لوله‌های انتقال آب در کشاورزی هستند. گرید مواد اولیه از PE80 به PE100 پیشرفت چشمگیری در خواص مکانیکی و مقاومت در برابر تنش‌های محیطی ایجاد کرده است.</p>
+
+        <h3>۱. مقاومت کششی و تنش طراحی (MRS)</h3>
+        <p>شاخص MRS (Minimum Required Strength) نشان‌دهنده حداقل مقاومت مورد نیاز مواد در دمای ۲۰ درجه سانتی‌گراد پس از ۵۰ سال است:</p>
+        <ul>
+          <li><strong>گرید PE80:</strong> دارای MRS معادل ۸ مگاپاسکال.</li>
+          <li><strong>گرید PE100:</strong> دارای MRS معادل ۱۰ مگاپاسکال (پلی‌اتیلن نسل جدید با چگالی مولکولی بالاتر).</li>
+        </ul>
+
+        <div class="tech-box">
+          <i class="fa-solid fa-circle-info"></i> <strong>مزیت اقتصادی:</strong> لوله‌های PE100 به دلیل استحکام بالاتر، در فشار کاری مشخص (مثلاً ۱۰ بار) دارای ضخامت دیواره نازک‌تر، وزن سبک‌تر و در نتیجه قیمت تمام‌شده اقتصادی‌تر نسبت به PE80 هستند.
+        </div>
+
+        <h3>۲. استاندارد جهاد کشاورزی و ضوابط فنی</h3>
+        <p>مطابق با استانداردهای رسمی معاونت آب و خاک وزارت جهاد کشاورزی، در خطوط اصلی و آبرسانی تحت‌فشار با فشارهای کاری نامی ۶، ۱۰ و ۱۶ بار، استفاده از لوله‌های PE100 با گرید تاییدشده و گواهی آب وخاک ارجحیت دارد تا طول عمر مفید شبکه به بالای ۵۰ سال برسد.</p>
+      </div>
+    </article>
+
+    <!-- مقاله سوم -->
+    <article class="article-card">
+      <div class="article-meta">
+        <span><i class="fa-regular fa-calendar"></i> ۱۴۰۵/۰۹/۲۲</span>
+        <span><i class="fa-regular fa-clock"></i> زمان مطالعه: ۸ دقیقه</span>
+        <span><i class="fa-solid fa-tag"></i> پمپ و الکتروموتور</span>
+      </div>
+      <h2 class="article-title">نحوه محاسبه توان مناسب الکتروپمپ شناور چاه بدون خطا</h2>
+      <div class="article-content">
+        <p>انتخاب نادرست الکتروپمپ شناور چاه عمیق منجر به سوختن سیم‌پیچ، افت شدید آبدهی یا مصرف بی‌رویه برق می‌شود. محاسبه دقیق هد دینامیکی کل (TDH) و توان الکتروموتور از اصول بنیادین مهندسی تأسیسات است.</p>
+
+        <h3>۱. اجزای تشکیل‌دهنده هد دینامیکی کل (TDH)</h3>
+        <p>مجموع ارتفاع‌هایی که پمپ باید غلبه کند تا آب را به نقطه مصرف برساند فرمول زیر را تشکیل می‌دهد:</p>
+        <p style="background: #f1f5f9; padding: 12px; border-radius: 8px; font-family: monospace; text-align: center; font-weight: bold; color: #1e293b;">
+          TDH = H_static + H_drawdown + H_friction + H_pressure
+        </p>
+        <ul>
+          <li><strong>ارتفاع استاتیک (H_static):</strong> فاصله عمودی از سطح آب سکون درون چاه تا بالاترین نقطه تخلیه.</li>
+          <li><strong>افت سطح آب در اثر پمپاژ (H_drawdown):</strong> افت سطح آب چاه در زمان پمپاژ دبی طراحی.</li>
+          <li><strong>افت اصطکاکی لوله‌ها و اتصالات (H_friction):</strong> افت هد ناشی از اصطکاک آب با جداره لوله آبچکان و اتصالات (با استفاده از فرمول هازن-ویلیامز یا جدول دبی-افت).</li>
+          <li><strong>فشار سر چاه (H_pressure):</strong> فشار مورد نیاز در خروجی لوله یا سیستم آبیاری تحت‌فشار (مثلاً ۲.۵ بار برای هیدروسیکلون یا سیستم مرکزی).</li>
+        </ul>
+
+        <h3>۲. محاسبه توان الکتروموتور (kW / HP)</h3>
+        <p>پس از به دست آوردن دبی (Q بر حسب مترمکعب بر ساعت) و هد کل (H بر حسب متر)، توان الکتروموتور از رابطه هیدرولیکی زیر محاسبه می‌گردد:</p>
+        <p style="background: #f1f5f9; padding: 12px; border-radius: 8px; font-family: monospace; text-align: center; font-weight: bold; color: #1e293b;">
+          P (kW) = (Q × TDH × ρ × g) / (3600 × \eta_{pump} \times \eta_{motor})
+        </p>
+        <div class="tech-box">
+          <i class="fa-solid fa-triangle-exclamation"></i> <strong>توصیه مهندسی:</strong> همیشه در انتخاب نهایی پمپ، ضریب اطمینان ۱۰ الی ۱۵ درصدی در نظر گرفته شده و منحنی عملکرد پمپ (Pump Curve) با نقطه کاری تقاطع داده شود.
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <!-- فوتر هماهنگ با پروژه -->
+  <footer class="footer bh-footer" aria-label="اطلاعات و لینک‌های فروشگاه">
+    <div class="container">
+      <div class="bh-footer-intro">
+        <span class="bh-footer-kicker">تجهیزات نوین مهندسی آب و خاک</span>
+        <div class="bh-footer-intro-row">
+          <h2>تأمین مستقیم خطوط انتقال و آبرسانی<br><em>با تضمین اصالت کالا و بارنامه رسمی کارخانه</em></h2>
+          <a href="#catalog" class="bh-footer-shop">
+            مشاهده کاتالوگ و خرید آنلاین <i class="fa-solid fa-arrow-up-left"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="bh-footer-grid">
+        <div class="bh-footer-column bh-footer-about">
+          <a class="brand" href="index.html">
+            <span class="brand-mark bh26-footer-logo">
+              <i class="fa-solid fa-seedling"></i>
+            </span>
+            <span>
+              <span class="brand-name">اب</span>
+              <span class="brand-sub">تجهیزات و تأسیسات نوین کشاورزی</span>
+            </span>
+          </a>
+          <p>
+            اب مرجع تخصصی تأمین مستقیم تجهیزات لوله‌کشی، آبیاری تحت‌فشار و پمپ‌های کشاورزی است که پروژه‌های مزارع و باغات سراسر کشور را با استانداردهای رسمی تجهیز می‌نماید.
+          </p>
+          <div class="bh-footer-socials" aria-label="شبکه‌های اجتماعی">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-instagram"></i> اینستاگرام
+            </a>
+            <a href="https://t.me" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-telegram"></i> کانال تلگرام
+            </a>
+            <a href="https://wa.me/989123456789" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-whatsapp"></i> پشتیبانی واتساپ
+            </a>
+          </div>
+        </div>
+
+        <div class="bh-footer-column">
+          <h3>دسترسی سریع</h3>
+          <ul>
+            <li><a href="shop.html">فروشگاه تجهیزات</a></li>
+            <li><a href="blog.html">مقالات و آموزش مهندسی</a></li>
+            <li><a href="about.html">درباره ما</a></li>
+            <li><a href="contact.html">تماس با ما</a></li>
+          </ul>
+        </div>
+
+        <div class="bh-footer-column">
+          <h3>راهنمای مشتریان</h3>
+          <ul>
+            <li><a href="faq.html">سوالات متداول</a></li>
+            <li><a href="shipping.html">ارسال و بازگشت کالا</a></li>
+            <li><a href="terms.html">قوانین و مقررات</a></li>
+            <li><a href="privacy.html">حریم خصوصی</a></li>
+          </ul>
+        </div>
+
+        <div class="bh-footer-column">
+          <h3>حساب کاربری</h3>
+          <ul>
+            <li><a href="account.html">حساب من</a></li>
+            <li><a href="orders.html">سفارش‌های من</a></li>
+            <li><a href="favorites.html">علاقه‌مندی‌ها</a></li>
+          </ul>
+        </div>
+
+        <div class="bh-footer-column bh-footer-contact">
+          <h3>ارتباط با فروشگاه</h3>
+          <p>
+            <i class="fa-solid fa-location-dot"></i>
+            <span>تبریز , کیلومتر 8 جاده تهران نرسیده به سه راهی اهر فروشگاه تسیسات  کشاورزی اب</span>
+          </p>
+          <a href="tel:04112345678">
+            <i class="fa-solid fa-phone"></i>
+            <span dir="ltr">04112345678</span>
+          </a>
+          <a href="tel:09143006419">
+            <i class="fa-solid fa-phone"></i>
+            <span dir="ltr">09143006419</span>
+          </a>
+          <a class="bh-footer-trust" href="https://enamad.ir" rel="noopener noreferrer nofollow" target="_blank">
+            استعلام نماد اعتماد الکترونیکی
+            <i class="fa-solid fa-arrow-up-left"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="bh-footer-bottom">
+        <span class="bh-footer-copyright">© ۱۴۰۵ تمامی حقوق و مالکیت معنوی برای فروشگاه تأسیسات کشاورزی اب محفوظ است.</span>
+        <span class="bh-footer-bottom-note">طراحی و اجرا مطابق با استانداردهای مهندسی سیستم‌های آبرسانی نوین ایران</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
